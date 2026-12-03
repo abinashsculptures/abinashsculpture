@@ -1,5 +1,11 @@
 # Abinash Sculptures — E-commerce Upgrade Roadmap
 
+## Current request — Custom 3D Printing
+- [ ] Add the homepage feature and dedicated responsive service page with category imagery.
+- [ ] Add a validated quote request form using the existing enquiry records and private reference uploads.
+- [ ] Add an admin enquiry list with statuses, quotation amounts, notes, and customer contact links.
+- [ ] Verify the page and form flow without changing the existing database schema or checkout.
+
 Decisions (from user):
 - Razorpay: keys NOT available yet. Build checkout + order flow; payment plug-in later.
 - Auth: Email OTP (magic link/OTP) + Google OAuth now. Phone OTP later (needs SMS provider).

@@ -1,0 +1,2 @@
+# Project Architecture
+- The Custom 3D Printing experience reuses the existing custom enquiry and quotation tables, adds isolated private reference-file storage, and keeps public service pages separate from admin management to avoid changing established commerce data.
